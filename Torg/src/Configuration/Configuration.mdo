@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="58fafa52-ae3c-4940-831f-082f7ffbb178">
+  <name>ProduktiEDT</name>
+  <synonym>
+    <key>ru</key>
+    <value>Produkti EDT</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="397cc6fd-fb53-4327-ae32-c5e8e99211db"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="66267714-a0c2-4c51-8a0c-768fcf72f060"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="e46ef4ca-1687-4f9c-8a5a-9d0f73f545ff"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="69f0b15b-990a-43af-b527-f0546c3e59fb"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="76a20ce5-8193-4c5b-95bd-63b788b79490"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="150b922f-30a6-4cb6-acca-4b66cd7787fe"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="d5b7e595-adfe-470b-afe0-3d2c83334953"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.27</compatibilityMode>
+  <languages uuid="e89a0e71-69cc-4d99-99fa-a7bdff2430f4">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.Продукты</subsystems>
+  <catalogs>Catalog.Товары</catalogs>
+  <documents>Document.Продажа</documents>
+</mdclass:Configuration>
