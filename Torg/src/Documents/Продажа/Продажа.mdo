@@ -23,8 +23,18 @@
   <numberAllowedLength>Variable</numberAllowedLength>
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.Продажа.Form.ФормаДокумента</defaultObjectForm>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <forms uuid="0cb07dfb-4b2f-448d-80d4-104b910ac888">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
   <tabularSections uuid="9c980dfd-4d4e-423c-bf8c-0d6fe81c36c6">
     <producedTypes>
       <objectType typeId="b09f492f-038f-478b-af64-3ef3435dd667" valueTypeId="0271ce0f-e513-4185-8ee3-d636a0c17d22"/>
